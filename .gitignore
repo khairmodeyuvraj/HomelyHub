@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment files (keep .env.example templates tracked)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Build & logs
+frontend/dist/
+dist/
+*.log
