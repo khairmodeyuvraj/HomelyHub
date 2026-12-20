@@ -32,9 +32,9 @@ Add current screenshots before submitting the repository. A useful minimum set i
 Store them in `docs/screenshots/` and replace the paths below with your actual filenames:
 
 ```md
-![Property search](docs/screenshots/property-search.png)
-![Property details](docs/screenshots/property-details.png)
-![AI Trip Genie](docs/screenshots/trip-genie.png)
+![Property search](https://drive.google.com/file/d/1dGJQ0qJJYXRbXULR14yNsCtPTkaUCLYg/view?usp=sharing)
+![Property details](https://drive.google.com/file/d/1QEbAZ8lKUzNDMSp7aZE6RyykylYlA7Dw/view?usp=sharing)
+![AI Trip Genie](https://drive.google.com/file/d/1v09ZBZNhDMJsRlm_2ypaImpjlGHXFbgd/view?usp=sharing)
 ```
 
 ## Technology Stack
